@@ -47,14 +47,10 @@
  * @endcond
  *
  */
+#include "custom_def.h"
 
 #include "Board_LED.h"
 
-/* GPIO Pin identifier */
-typedef struct _GPIO_PIN {
-  XMC_GPIO_PORT_t *port;
-  uint8_t pin;
-} GPIO_PIN;
 
 /* LED GPIO Pins */
 static const GPIO_PIN LED_PIN[] = {{XMC_GPIO_PORT1, 1}, {XMC_GPIO_PORT1, 0}};

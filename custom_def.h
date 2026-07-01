@@ -9,6 +9,8 @@ extern "C" {
 #include <stdio.h>
 #include <stdlib.h>
 
+#include "xmc_gpio.h"
+
 #ifndef HZ
 #define HZ 1000
 #endif
@@ -17,8 +19,13 @@ extern "C" {
 
 #define TEST_LOOP_N 10000
 
-#define LED1 P1_1
-#define LED2 P1_0
+/* GPIO Pin identifier */
+typedef struct _GPIO_PIN {
+  XMC_GPIO_PORT_t *port;
+  uint8_t pin;
+} GPIO_PIN;
+
+
 
 #ifdef __cplusplus
 }

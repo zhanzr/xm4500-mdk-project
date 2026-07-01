@@ -15,18 +15,9 @@
  */
 #define CMSIS_device_header "XMC4500.h"
 
-/* ARM::CMSIS-Compiler:STDOUT:UART&CMSIS@1.0.0 */
+/* ARM::CMSIS-Compiler:STDOUT:ITM@1.1.0 */
 #define RTE_CMSIS_Compiler_STDOUT                /* CMSIS-Compiler STDOUT */
-#define RTE_CMSIS_Compiler_STDOUT_UART_CMSIS     /* CMSIS-Compiler STDOUT: UART: CMSIS */
-/* ARM::CMSIS-View:Event Recorder&DAP@1.6.0 */
-#define RTE_CMSIS_View_EventRecorder
-#define RTE_CMSIS_View_EventRecorder_DAP
-/* ARM::RTOS&FreeRTOS:Config&FreeRTOS@11.3.0 */
-#define RTE_RTOS_FreeRTOS_CONFIG        /* RTOS FreeRTOS Config for FreeRTOS API */
-/* ARM::RTOS&FreeRTOS:Core&Cortex-M@11.3.0 */
-#define RTE_RTOS_FreeRTOS_CORE          /* RTOS FreeRTOS Core */
-/* ARM::RTOS&FreeRTOS:Heap&Heap_4@11.3.0 */
-#define RTE_RTOS_FreeRTOS_HEAP_4        /* RTOS FreeRTOS Heap 4 */
+#define RTE_CMSIS_Compiler_STDOUT_ITM            /* CMSIS-Compiler STDOUT: ITM */
 /* Infineon::CMSIS Driver:USART@2.14 */
 #define RTE_Drivers_USART
 /* Infineon::Device:RTE_Device@1.2.0 */
