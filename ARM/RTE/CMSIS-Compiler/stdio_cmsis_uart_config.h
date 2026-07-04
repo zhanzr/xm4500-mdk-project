@@ -46,7 +46,7 @@
 // <i> Common values: 9600, 19200, 38400, 57600, 115200, 230400, 460800, 921600
 // <i> Default: 115200
 #ifndef STDIO_UART_BAUDRATE
-#define STDIO_UART_BAUDRATE       256000
+#define STDIO_UART_BAUDRATE       921600
 #endif
 
 #endif /* STDIO_CMSIS_UART_CONFIG_H_ */
