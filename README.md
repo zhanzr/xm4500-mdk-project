@@ -11,14 +11,40 @@ ARMCLANG 6.24
 #### With FPU
 ===================================================
 -O1
-MicroSecond for one run through Dhrystone[4-6239]:       3.117
-Dhrystones per Second:  320769.844
-DMIPS/MHz:      1.521
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 40884
+Total time (secs): 40.884000
+Iterations/Sec   : 244.594462
+Iterations       : 10000
+Compiler version : GCCClang 20.0.0git
+Compiler flags   : -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x988c
+Correct operation validated. See readme.txt for run and reporting rules.
+CoreMark 1.0 : 244.594462 / GCCClang 20.0.0git -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar / STACK
 ===================================================
 -Omax
-MicroSecond for one run through Dhrystone[4-2522]:       1.259
-Dhrystones per Second:  794281.188
-DMIPS/MHz:      3.767
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 24076
+Total time (secs): 24.076000
+Iterations/Sec   : 415.351387
+Iterations       : 10000
+Compiler version : GCCClang 20.0.0git
+Compiler flags   : -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x988c
+Correct operation validated. See readme.txt for run and reporting rules.
+CoreMark 1.0 : 415.351387 / GCCClang 20.0.0git -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar / STACK
 ===================================================
 
 
@@ -27,14 +53,40 @@ ARMCLANG 6.24
 #### With FPU
 ===================================================
 -O1
-MicroSecond for one run through Dhrystone[5-13537]:      6.766
-Dhrystones per Second:  147797.812
-DMIPS/MHz:      0.584
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 110020
+Total time (secs): 110.020000
+Iterations/Sec   : 90.892565
+Iterations       : 10000
+Compiler version : GCCClang 20.0.0git
+Compiler flags   : -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x988c
+Correct operation validated. See readme.txt for run and reporting rules.
+CoreMark 1.0 : 90.892565 / GCCClang 20.0.0git -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar / STACK
 ===================================================
--Ofast
-MicroSecond for one run through Dhrystone[5-12384]:      6.189
-Dhrystones per Second:  161563.938
-DMIPS/MHz:      0.639
+-Omax
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 58260
+Total time (secs): 58.260000
+Iterations/Sec   : 171.644353
+Iterations       : 10000
+Compiler version : GCCClang 20.0.0git
+Compiler flags   : -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x988c
+Correct operation validated. See readme.txt for run and reporting rules.
+CoreMark 1.0 : 171.644353 / GCCClang 20.0.0git -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar / STACK
 ===================================================
 
 
@@ -61,14 +113,40 @@ void FunctionTwo(void) {
 #### Without FPU
 ===================================================
 -O1
-MicroSecond for one run through Dhrystone[4-6406]:       3.201
-Dhrystones per Second:  312402.375
-DMIPS/MHz:      1.482
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 41633
+Total time (secs): 41.633000
+Iterations/Sec   : 240.194077
+Iterations       : 10000
+Compiler version : GCCClang 20.0.0git
+Compiler flags   : -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x988c
+Correct operation validated. See readme.txt for run and reporting rules.
+CoreMark 1.0 : 240.194077 / GCCClang 20.0.0git -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar / STACK
 ===================================================
 -Omax
-MicroSecond for one run through Dhrystone[4-2655]:       1.325
-Dhrystones per Second:  754432.312
-DMIPS/MHz:      3.578
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 23699
+Total time (secs): 23.699000
+Iterations/Sec   : 421.958732
+Iterations       : 10000
+Compiler version : GCCClang 20.0.0git
+Compiler flags   : -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x988c
+Correct operation validated. See readme.txt for run and reporting rules.
+CoreMark 1.0 : 421.958732 / GCCClang 20.0.0git -xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c -fno-rtti -funsigned-char -fshort-enums -fshort-wchar / STACK
 ===================================================
 
 
